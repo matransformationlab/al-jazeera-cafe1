@@ -1,0 +1,2199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Jazeera Cafe & Hotel - Bungoma's #1 Restaurant & Hotel | 24/7 Halal Service</title>
+    <meta name="description" content="Bungoma's legendary halal restaurant & hotel since 2010. 100% Halal certified, legendary pilau, clean rooms, WiFi, football lounge. Book: +254 700 488888">
+    <meta name="keywords" content="Bungoma hotel, Bungoma restaurant, best hotel Bungoma, top restaurant Bungoma, halal restaurant Bungoma, Bungoma football lounge, guest house Bungoma, 24/7 restaurant Kenya, Somali food Bungoma, Kenyan cuisine Bungoma">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Al Jazeera Cafe & Hotel - Bungoma's #1 Restaurant & Hotel">
+    <meta property="og:description" content="100% Halal certified, legendary pilau, clean rooms, WiFi, football lounge. Open 24/7 since 2010.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://al-jazeera-cafe.github.io/al-jazeera-cafe">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="Al Jazeera Cafe & Hotel">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Al Jazeera Cafe & Hotel - Bungoma's #1 Restaurant & Hotel">
+    <meta name="twitter:description" content="100% Halal certified, legendary pilau, clean rooms, WiFi, football lounge. Book: +254 700 488888">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Al Jazeera Cafe & Hotel",
+        "description": "Bungoma's legendary halal restaurant and hotel since 2010. 100% Halal certified with guest rooms, football lounge, and 24/7 service.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Kanduyi-Bungoma Road, Near County Assembly",
+            "addressLocality": "Bungoma",
+            "addressRegion": "Western",
+            "postalCode": "50200",
+            "addressCountry": "KE"
+        },
+        "telephone": "+254700488888",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "$$",
+        "servesCuisine": ["Kenyan", "Somali", "Halal"],
+        "acceptsReservations": true,
+        "paymentAccepted": ["Cash", "M-Pesa"],
+        "hasMenu": "https://al-jazeera-cafe.github.io/al-jazeera-cafe#menu",
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 0.5636,
+            "longitude": 34.5564
+        },
+        "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=80",
+        "url": "https://al-jazeera-cafe.github.io/al-jazeera-cafe",
+        "sameAs": [
+            "https://instagram.com/aljazeeracafe.bgm",
+            "https://facebook.com/aljazeeracafe.bgm",
+            "https://tiktok.com/@aljazeeracafe.bgm"
+        ]
+    }
+    </script>
+    
+    <!-- Styles -->
+    <style>
+        /* CSS Variables - Brand Colors */
+        :root {
+            --primary-green: #7FD957;
+            --primary-green-dark: #4A7C2C;
+            --metallic-silver: #C0C0C0;
+            --deep-black: #0A0A0A;
+            --gold-accent: #D4AF37;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(127, 217, 87, 0.2);
+            --shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --radius: 12px;
+            --radius-lg: 24px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #ffffff;
+            background: var(--deep-black);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        /* Header Banner */
+        .header-banner {
+            background: linear-gradient(90deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            padding: 8px 0;
+            overflow: hidden;
+            position: relative;
+            z-index: 1001;
+        }
+
+        .banner-text {
+            display: flex;
+            white-space: nowrap;
+            animation: scroll-left 30s linear infinite;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .banner-text span {
+            margin: 0 50px;
+        }
+
+        @keyframes scroll-left {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(10, 10, 10, 0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--glass-border);
+            transition: var(--transition);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.3rem;
+            font-weight: 900;
+            color: var(--primary-green);
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-weight: 600;
+            color: #ffffff;
+            position: relative;
+            padding: 8px 0;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-green);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-green);
+            cursor: pointer;
+            padding: 5px;
+            border-radius: var(--radius);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 65px;
+            background: linear-gradient(135deg, var(--deep-black) 0%, #1a1a1a 100%);
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') center/cover;
+            filter: brightness(0.3);
+            z-index: -1;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(10, 10, 10, 0.8) 0%, rgba(10, 10, 10, 0.4) 100%);
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            color: white;
+            padding: 40px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-title {
+            font-size: clamp(2.5rem, 6vw, 5rem);
+            margin-bottom: 20px;
+            background: linear-gradient(90deg, var(--primary-green) 0%, var(--gold-accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: var(--metallic-silver);
+            font-weight: 400;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #e2e8f0;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1rem;
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn-secondary {
+            background: var(--glass-bg);
+            color: var(--primary-green);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(127, 217, 87, 0.2);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 20px;
+            color: var(--primary-green);
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--metallic-silver);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Stats */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .stat-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            margin-bottom: 15px;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold-accent);
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: var(--metallic-silver);
+        }
+
+        /* About */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--metallic-silver);
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+        }
+
+        .about-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        /* Menu */
+        .menu-filters {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 12px 24px;
+            border-radius: 50px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--metallic-silver);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            backdrop-filter: blur(5px);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            border-color: transparent;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+        }
+
+        .menu-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+            border-color: var(--primary-green);
+        }
+
+        .menu-image {
+            height: 200px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .menu-content {
+            padding: 25px;
+        }
+
+        .menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .menu-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+
+        .menu-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--gold-accent);
+        }
+
+        .menu-description {
+            color: var(--metallic-silver);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .menu-order-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .menu-order-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Hotel */
+        .hotel-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .room-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+        }
+
+        .room-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow);
+        }
+
+        .room-image {
+            height: 250px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .room-content {
+            padding: 25px;
+        }
+
+        .room-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .room-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-green);
+        }
+
+        .room-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--gold-accent);
+        }
+
+        .room-description {
+            color: var(--metallic-silver);
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .room-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .room-feature {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: var(--metallic-silver);
+        }
+
+        .room-feature i {
+            color: var(--primary-green);
+            font-size: 0.8rem;
+        }
+
+        .room-book-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .room-book-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Football */
+        .football-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .football-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--metallic-silver);
+        }
+
+        .football-text p {
+            margin-bottom: 20px;
+        }
+
+        .football-image {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .football-schedule {
+            margin-top: 30px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .match-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .match-item:last-child {
+            border-bottom: none;
+        }
+
+        .match-teams {
+            font-weight: 600;
+            color: var(--metallic-silver);
+        }
+
+        .match-time {
+            font-weight: 500;
+            color: var(--primary-green);
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.7;
+            color: var(--metallic-silver);
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-name {
+            font-weight: 600;
+            color: var(--primary-green);
+        }
+
+        .author-role {
+            font-size: 0.9rem;
+            color: var(--metallic-silver);
+        }
+
+        .testimonial-quote {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 3rem;
+            color: var(--primary-green);
+            opacity: 0.3;
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            backdrop-filter: blur(10px);
+        }
+
+        .faq-question {
+            width: 100%;
+            padding: 20px;
+            background: transparent;
+            border: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-green);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: rgba(127, 217, 87, 0.1);
+        }
+
+        .faq-icon {
+            transition: var(--transition);
+            color: var(--gold-accent);
+        }
+
+        .faq-question.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq-answer.active {
+            max-height: 300px;
+        }
+
+        .faq-answer-content {
+            padding: 0 20px 20px;
+            color: var(--metallic-silver);
+            line-height: 1.7;
+        }
+
+        /* Contact */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .contact-details h3 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: var(--primary-green);
+        }
+
+        .contact-details p {
+            color: var(--metallic-silver);
+        }
+
+        .contact-form {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--primary-green);
+        }
+
+        .form-input,
+        .form-textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-input:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+            box-shadow: 0 0 0 3px rgba(127, 217, 87, 0.2);
+        }
+
+        .form-textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+            color: white;
+            border: none;
+            border-radius: var(--radius);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+
+        /* Map */
+        .map {
+            height: 400px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .map-container {
+            height: 100%;
+        }
+
+        /* Footer */
+        .footer {
+            background: linear-gradient(135deg, var(--deep-black) 0%, #1a1a1a 100%);
+            color: white;
+            padding: 60px 0 20px;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--primary-green);
+        }
+
+        .footer-column p,
+        .footer-column ul {
+            color: var(--metallic-silver);
+            line-height: 1.8;
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column ul li a {
+            color: var(--metallic-silver);
+            transition: var(--transition);
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--primary-green);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-green);
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .social-link:hover {
+            background: var(--primary-green);
+            color: white;
+            border-color: transparent;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid var(--glass-border);
+            color: var(--metallic-silver);
+            font-size: 0.9rem;
+        }
+
+        .payment-info {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius);
+            padding: 20px;
+            margin-top: 20px;
+            backdrop-filter: blur(5px);
+        }
+
+        .payment-info h4 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--primary-green);
+        }
+
+        .payment-details {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .payment-details i {
+            color: var(--primary-green);
+        }
+
+        /* Floating Buttons */
+        .floating-buttons {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 999;
+        }
+
+        .floating-btn {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-btn {
+            background: #25d366;
+            animation: pulse 2s infinite;
+        }
+
+        .scroll-top-btn {
+            background: linear-gradient(135deg, var(--primary-green) 0%, var(--primary-green-dark) 100%);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .about-content,
+            .football-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(10, 10, 10, 0.95);
+                flex-direction: column;
+                padding: 20px;
+                backdrop-filter: blur(12px);
+                border-top: 1px solid var(--glass-border);
+            }
+            
+            .nav-menu.active {
+                display: flex;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .hero-content {
+                padding: 30px 20px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .stats-grid,
+            .menu-grid,
+            .testimonials-grid,
+            .hotel-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .floating-buttons {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            opacity: 0;
+            animation: fadeIn 0.8s ease forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+
+        /* Scroll Bar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--deep-black);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-green);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--primary-green-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Banner -->
+    <div class="header-banner">
+        <div class="banner-text">
+            <span>🇰🇪 Bungoma's Legendary Halal Restaurant · 100% Halal Certified · Open Daily 6AM-11PM · Book Now: +254 700 488888</span>
+            <span>📞 AL JAZEERA CAFE & HOTEL · Bungoma Town Center · M-PESA Till: 700488888 · @aljazeeracafe.bgm</span>
+            <span>🍽️ Best Hotel Bungoma · Top Restaurant Bungoma · Halal Football Lounge Bungoma · 24/7 Service</span>
+            <span>🏆 Family-Owned Since 2010 · Tourism Board Rated · Food Safety Compliant · A Taste of Family Warmth</span>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <span>AL JAZEERA CAFE & HOTEL</span>
+                </div>
+                <nav>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#menu" class="nav-link">Menu</a></li>
+                        <li><a href="#hotel" class="nav-link">Hotel</a></li>
+                        <li><a href="#football" class="nav-link">Football</a></li>
+                        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content animate-in">
+                <h1 class="hero-title">Bungoma's Legendary</h1>
+                <p class="hero-subtitle">100% Halal Restaurant · Hotel · Football Lounge</p>
+                <p class="hero-description">
+                    Since 2010, we've been Bungoma's premier destination for authentic Kenyan-Somali cuisine, 
+                    comfortable accommodation, and unforgettable match-day experiences. A taste of family warmth.
+                </p>
+                <div class="stats-grid" style="margin-top: 30px; margin-bottom: 30px;">
+                    <div class="stat-card" style="background: transparent; border: 1px solid var(--glass-border);">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Halal Certified</div>
+                    </div>
+                    <div class="stat-card" style="background: transparent; border: 1px solid var(--glass-border);">
+                        <div class="stat-number">4.8★</div>
+                        <div class="stat-label">Google Rating</div>
+                    </div>
+                    <div class="stat-card" style="background: transparent; border: 1px solid var(--glass-border);">
+                        <div class="stat-number">2010</div>
+                        <div class="stat-label">Est. Since</div>
+                    </div>
+                    <div class="stat-card" style="background: transparent; border: 1px solid var(--glass-border);">
+                        <div class="stat-number">1000+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">
+                        <i class="fas fa-utensils"></i> View Menu
+                    </a>
+                    <a href="https://wa.me/254700488888?text=I want to order/book at Al Jazeera Cafe Bungoma" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Order
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Our Story</h2>
+                <p class="section-subtitle">From family kitchen to Bungoma's table</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text animate-in delay-1">
+                    <p>Founded by Omar Sharif in the early 2010s, Al Jazeera Cafe began as a family kitchen with one mission: feed people honest food and treat every guest like family.</p>
+                    <p>Our first menu was simple but legendary: pilau, meat stew, and ugali na nyama. Over the years, we've become Bungoma's meeting point — for students grabbing lunch, families celebrating milestones, travelers needing a clean bed, and friends gathering to watch football on Friday nights.</p>
+                    <p>What makes us different? We're not just a restaurant — we're a community hub where people become family. Al Jazeera is a legend and part of Bungoma's history.</p>
+                    <div class="testimonial-card" style="margin-top: 30px; position: relative;">
+                        <div class="testimonial-quote">
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                        <p class="testimonial-text">"We cook what we would serve our own children. We welcome guests the way we'd welcome our own family. That's the Al Jazeera promise — and it always will be."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4 class="author-name">Omar Sharif</h4>
+                                <p class="author-role">Founder & Head Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image animate-in delay-2">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Al Jazeera Cafe & Hotel - Bungoma's Legendary Restaurant">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Everything you need under one roof</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card animate-in delay-1">
+                    <div class="stat-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="stat-number">🍽️</div>
+                    <h3>Restaurant</h3>
+                    <p>100% Halal, home-cooked Swahili meals. Breakfast from 6am. Friday biryani special.</p>
+                </div>
+                
+                <div class="stat-card animate-in delay-2">
+                    <div class="stat-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <div class="stat-number">🛏️</div>
+                    <h3>Guest Rooms</h3>
+                    <p>Clean, comfortable rooms with WiFi. Safe parking. Perfect for travelers.</p>
+                </div>
+                
+                <div class="stat-card animate-in delay-3">
+                    <div class="stat-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <div class="stat-number">📺</div>
+                    <h3>Football Lounge</h3>
+                    <p>Large HD screens, match-day energy, and chill vibes for fans.</p>
+                </div>
+                
+                <div class="stat-card animate-in delay-1">
+                    <div class="stat-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="stat-number">📶</div>
+                    <h3>Free WiFi</h3>
+                    <p>Fast, reliable connection for work, study, or streaming.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section" id="menu">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Our Menu - 100% Halal</h2>
+                <p class="section-subtitle">From legendary pilau to authentic Somali specialties</p>
+            </div>
+            
+            <div class="menu-filters animate-in delay-1">
+                <button class="filter-btn active" data-category="all">All Items</button>
+                <button class="filter-btn" data-category="kenyan">Kenyan Specialties</button>
+                <button class="filter-btn" data-category="somali">Somali Specialties</button>
+                <button class="filter-btn" data-category="breakfast">Breakfast</button>
+                <button class="filter-btn" data-category="beverages">Beverages</button>
+            </div>
+            
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items loaded via JavaScript -->
+            </div>
+            
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="#" class="btn btn-primary" onclick="generateQR()">
+                    <i class="fas fa-qrcode"></i> Generate Menu QR Code
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hotel Section -->
+    <section class="section" id="hotel">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Guest Accommodation</h2>
+                <p class="section-subtitle">Clean rooms · WiFi · Safe Parking · 24/7 Service</p>
+            </div>
+            
+            <div class="hotel-grid" id="hotelGrid">
+                <!-- Hotel rooms loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Football Section -->
+    <section class="section" id="football">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Football Lounge</h2>
+                <p class="section-subtitle">Match days · Large screens · Chill vibes</p>
+            </div>
+            
+            <div class="football-content">
+                <div class="football-text animate-in delay-1">
+                    <p>Every game feels bigger on our screens. Al Jazeera is Bungoma's go-to spot for football fans — from Premier League weekends to Champions League nights. Bring your crew, order a feast, and settle in.</p>
+                    <p>What's On: Large HD screens, match-day atmosphere, open late on game nights</p>
+                    
+                    <div class="football-schedule">
+                        <h3>⚽ Upcoming Matches</h3>
+                        <div class="match-item">
+                            <div class="match-teams">Premier League: Arsenal vs Liverpool</div>
+                            <div class="match-time">Sunday, 8:00 PM</div>
+                        </div>
+                        <div class="match-item">
+                            <div class="match-teams">Champions League: Barcelona vs Real Madrid</div>
+                            <div class="match-time">Tuesday, 9:00 PM</div>
+                        </div>
+                        <div class="match-item">
+                            <div class="match-teams">Premier League: Manchester United vs Chelsea</div>
+                            <div class="match-time">Saturday, 6:30 PM</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="football-image animate-in delay-2">
+                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Football Lounge at Al Jazeera Cafe">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-subtitle">Real reviews from real customers</p>
+            </div>
+            
+            <div class="testimonials-grid" id="testimonialsGrid">
+                <!-- Testimonials loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know</p>
+            </div>
+            
+            <div class="faq-container animate-in delay-1" id="faqContainer">
+                <!-- FAQ items loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Visit Us Today</h2>
+                <p class="section-subtitle">Located in Bungoma Town Center - Easy to find, hard to forget</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info animate-in delay-1">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Location</h3>
+                            <p>Kanduyi-Bungoma Road, Near County Assembly<br>Bungoma Town Center, Kenya</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Contact</h3>
+                            <p><strong>Phone:</strong> +254 700 488888<br><strong>Email:</strong> iamtherealistmo@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Hours</h3>
+                            <p>24/7 Service<br>Restaurant: 6AM - 11PM Daily<br>Hotel: Check-in flexible</p>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-info">
+                        <h4>💳 Payment Methods</h4>
+                        <div class="payment-details">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <span>M-PESA Till: <strong>700488888</strong></span>
+                        </div>
+                        <div class="payment-details">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Cash payments accepted</span>
+                        </div>
+                        <div class="payment-details">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>WhatsApp Pay available</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form animate-in delay-2" id="contactForm">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Your Name</label>
+                        <input type="text" id="name" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email Address</label>
+                        <input type="email" id="email" class="form-input" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea id="message" class="form-textarea" placeholder="Tell us about your visit or special requirements..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" id="map">
+        <div class="container">
+            <div class="section-header animate-in">
+                <h2 class="section-title">Find Us in Bungoma Town</h2>
+                <p class="section-subtitle">Coordinates: 0.5636° N, 34.5564° E · Near County Assembly</p>
+            </div>
+            <div class="map animate-in delay-1">
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.754698297754!2d34.5564!3d0.5636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMzQnMTAuMiJOIDM0wrAzNCc1OC4wIkU!5e0!3m2!1sen!2ske!4v1700000000000" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        title="Al Jazeera Cafe & Hotel - Bungoma Town Center">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>AL JAZEERA CAFE & HOTEL</h3>
+                    <p>Bungoma's legendary halal restaurant and hotel since 2010. Serving the community with heart and authentic flavors.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/aljazeeracafe.bgm" class="social-link" target="_blank" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com/aljazeeracafe.bgm" class="social-link" target="_blank" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://tiktok.com/@aljazeeracafe.bgm" class="social-link" target="_blank" aria-label="TikTok">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                        <a href="https://wa.me/254700488888" class="social-link" target="_blank" aria-label="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#hotel">Hotel</a></li>
+                        <li><a href="#football">Football</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul>
+                        <li>🍽️ Restaurant - 100% Halal</li>
+                        <li>🛏️ Guest Rooms - Clean & Comfortable</li>
+                        <li>🍴 Catering - Events & Parties</li>
+                        <li>📺 Football Lounge - Large Screens</li>
+                        <li>📶 Free WiFi - High Speed</li>
+                        <li>🅿️ Safe Parking - CCTV Monitored</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <p><strong>Location:</strong><br>Kanduyi-Bungoma Road<br>Near County Assembly<br>Bungoma Town Center, Kenya</p>
+                    <p><strong>Phone:</strong><br>+254 700 488888</p>
+                    <p><strong>Email:</strong><br>iamtherealistmo@gmail.com</p>
+                    <p><strong>Hours:</strong><br>24/7 Service</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AL JAZEERA CAFE & HOTEL. All Rights Reserved.</p>
+                <p>Built with ❤️ in Bungoma, Kenya · Elevating Bungoma's Hospitality to Global Standards</p>
+                <p>Confidential & Proprietary Platform · License: Halal Certified, Tourism Board Rated, Food Safety Compliant</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/254700488888?text=Hello Al Jazeera Cafe, I want to order/book" class="floating-btn whatsapp-btn" target="_blank" aria-label="WhatsApp Order">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTop" aria-label="Scroll to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Complete Menu Data
+        const menuItems = [
+            // Kenyan Specialties
+            {
+                id: 1,
+                name: "Nyama Choma (Grilled Goat)",
+                price: "KSh 850",
+                description: "Tender grilled goat meat with kachumbari and ugali - Bungoma's favorite",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 2,
+                name: "Pilau (Friday Special)",
+                price: "KSh 380",
+                description: "Legendary Friday pilau with tender beef - our signature dish since 2010",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 3,
+                name: "Ugali & Sukuma Wiki",
+                price: "KSh 250",
+                description: "Traditional maize meal with sautéed collard greens and beef stew",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 4,
+                name: "Chapati & Beans",
+                price: "KSh 200",
+                description: "Freshly made chapati with Kenyan-style stewed beans",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1609501676725-7186f017aa8c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 5,
+                name: "Githeri",
+                price: "KSh 180",
+                description: "Traditional Kenyan mix of maize and beans with meat stew",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1604329766524-fca692a8713c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 6,
+                name: "Mukimo",
+                price: "KSh 220",
+                description: "Mashed potatoes with peas, corn, and greens served with beef",
+                category: "kenyan",
+                image: "https://images.unsplash.com/photo-1609501676725-7186f017aa8c?auto=format&fit=crop&w=800&q=80"
+            },
+            
+            // Somali Specialties
+            {
+                id: 7,
+                name: "Bariis Iskukaris",
+                price: "KSh 750",
+                description: "Traditional Somali rice with tender lamb, raisins, and aromatic spices",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 8,
+                name: "Hilib Ari (Goat Meat)",
+                price: "KSh 650",
+                description: "Grilled goat meat marinated in Somali spices, served with anjero",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1609501676725-7186f017aa8c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 9,
+                name: "Maraq Digaag",
+                price: "KSh 550",
+                description: "Somali chicken stew with potatoes, carrots, and traditional spices",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1604329766524-fca692a8713c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 10,
+                name: "Anjero (Somali Pancake)",
+                price: "KSh 80",
+                description: "Soft, spongy Somali fermented pancake - perfect with any stew",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1609501676725-7186f017aa8c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 11,
+                name: "Malawax",
+                price: "KSh 120",
+                description: "Somali sweet pancakes served with honey - perfect for breakfast",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 12,
+                name: "Sambusa (4 pieces)",
+                price: "KSh 160",
+                description: "Crispy Somali samosas filled with spiced meat or vegetables",
+                category: "somali",
+                image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80"
+            },
+            
+            // Breakfast
+            {
+                id: 13,
+                name: "Full Breakfast",
+                price: "KSh 270",
+                description: "Complete morning meal with eggs, sausages, toast, and tea/coffee",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 14,
+                name: "Mandazi (3 pieces)",
+                price: "KSh 60",
+                description: "Sweet fried dough - Swahili breakfast favorite",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 15,
+                name: "Anjelo (Kenyan Pancake)",
+                price: "KSh 100",
+                description: "Traditional Kenyan pancakes served with honey or jam",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 16,
+                name: "Traditional Porridge (Uji)",
+                price: "KSh 70",
+                description: "Warm, nutritious traditional porridge with milk",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80"
+            },
+            
+            // Beverages
+            {
+                id: 17,
+                name: "Spiced Somali Tea",
+                price: "KSh 150",
+                description: "Traditional tea with cardamom, cinnamon, and cloves",
+                category: "beverages",
+                image: "https://images.unsplash.com/photo-1594631252845-29fc45865157?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 18,
+                name: "Fresh Mango Juice",
+                price: "KSh 250",
+                description: "Freshly squeezed mango juice, Kenyan mangoes",
+                category: "beverages",
+                image: "https://images.unsplash.com/photo-1622597467836-f3c7ca5b3c4d?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 19,
+                name: "Spiced Coffee",
+                price: "KSh 200",
+                description: "Somali spiced coffee with ginger and cardamom",
+                category: "beverages",
+                image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 20,
+                name: "Avocado Smoothie",
+                price: "KSh 300",
+                description: "Creamy avocado smoothie with Somali spices",
+                category: "beverages",
+                image: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=800&q=80"
+            },
+            
+            // Desserts
+            {
+                id: 21,
+                name: "Kaimati (4 pieces)",
+                price: "KSh 100",
+                description: "Sweet fried dumplings coated in sugar syrup",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 22,
+                name: "Halwa",
+                price: "KSh 150",
+                description: "Somali sweet pudding made with sugar and spices",
+                category: "breakfast",
+                image: "https://images.unsplash.com/photo-1555949258-eb6b91f2b7b9?auto=format&fit=crop&w=800&q=80"
+            }
+        ];
+
+        const hotelRooms = [
+            {
+                id: 1,
+                name: "Standard Room",
+                price: "KSh 2,500",
+                description: "Clean, comfortable room with double bed - perfect for solo travelers",
+                features: ["Double Bed", "Private Bathroom", "Free WiFi", "TV", "Safe Parking", "24/7 Security"],
+                image: "https://images.unsplash.com/photo-1631049307264-0a0ec9d70304?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 2,
+                name: "Deluxe Room",
+                price: "KSh 3,500",
+                description: "Spacious room with king bed and sitting area - ideal for couples",
+                features: ["King Bed", "Private Bathroom", "Free WiFi", "TV", "Sitting Area", "Mini Fridge", "City View"],
+                image: "https://images.unsplash.com/photo-1611892440507-42a792e24d32?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 3,
+                name: "Family Room",
+                price: "KSh 5,000",
+                description: "Large room with multiple beds - perfect for families with children",
+                features: ["Multiple Beds", "Private Bathroom", "Free WiFi", "TV", "Sitting Area", "Family Friendly", "Extra Space"],
+                image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 4,
+                name: "Executive Suite",
+                price: "KSh 7,000",
+                description: "Luxurious suite with separate living area - premium accommodation",
+                features: ["King Bed", "Private Bathroom", "Free WiFi", "TV", "Living Area", "Mini Bar", "Work Desk", "Premium Service"],
+                image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80"
+            }
+        ];
+
+        const testimonials = [
+            {
+                id: 1,
+                text: "Al Jazeera is my go-to place in Bungoma. The pilau is legendary - best I've ever had! The atmosphere during match days is unbeatable.",
+                name: "David Wanjala",
+                role: "Regular Customer since 2015",
+                avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 2,
+                text: "I stayed at Al Jazeera Guest House for a week during my business trip. Clean rooms, friendly staff, and the food is amazing. Feels like home!",
+                name: "Aisha Mohamed",
+                role: "Business Traveler",
+                avatar: "https://images.unsplash.com/photo-1494790108755-2616b332c1ca?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 3,
+                text: "The football shows here are the best in Bungoma! Large screens, great food, and amazing atmosphere. Perfect for watching Premier League with friends.",
+                name: "Michael Kiprop",
+                role: "Football Fan",
+                avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80"
+            },
+            {
+                id: 4,
+                text: "Omar and his team treat every guest like family. The biryani on Fridays is a must-try. This place is a Bungoma institution!",
+                name: "Fatuma Hassan",
+                role: "Local Resident",
+                avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80"
+            }
+        ];
+
+        const faqs = [
+            {
+                question: "What are your opening hours?",
+                answer: "We are open 24/7 for both dining and accommodation. Restaurant hours are 6AM-11PM daily, but our guest house reception is always available."
+            },
+            {
+                question: "Is all your food halal certified?",
+                answer: "Yes, 100% halal certified. All our meat is sourced from certified halal suppliers and prepared according to Islamic dietary laws."
+            },
+            {
+                question: "Do you offer room service?",
+                answer: "Yes, we offer 24/7 room service for all our hotel guests. You can order from our full menu and have it delivered to your room."
+            },
+            {
+                question: "Can I book a room in advance?",
+                answer: "Absolutely! We recommend booking in advance, especially during peak seasons or major football matches. Call +254 700 488888 or WhatsApp us."
+            },
+            {
+                question: "Do you show all football matches?",
+                answer: "Yes! We have 10 large HD screens and show Premier League, Champions League, La Liga, Serie A, and major African matches. Open late on game nights."
+            },
+            {
+                question: "What payment methods do you accept?",
+                answer: "We accept M-PESA (Till: 700488888), cash, and WhatsApp Pay. All payments are secure and instant."
+            }
+        ];
+
+        // DOM Elements
+        const menuGrid = document.getElementById('menuGrid');
+        const hotelGrid = document.getElementById('hotelGrid');
+        const testimonialsGrid = document.getElementById('testimonialsGrid');
+        const faqContainer = document.getElementById('faqContainer');
+        const contactForm = document.getElementById('contactForm');
+        const scrollTop = document.getElementById('scrollTop');
+        const mobileToggle = document.getElementById('mobileToggle');
+        const navMenu = document.getElementById('navMenu');
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            renderMenu('all');
+            renderHotelRooms();
+            renderTestimonials();
+            renderFAQ();
+            animateStats();
+            observeAnimations();
+            setupEventListeners();
+        });
+
+        function setupEventListeners() {
+            // Mobile Menu Toggle
+            mobileToggle.addEventListener('click', toggleMobileMenu);
+
+            // Scroll to top
+            scrollTop.addEventListener('click', () => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            // Menu Filter
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    renderMenu(btn.dataset.category);
+                });
+            });
+
+            // FAQ Toggle
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.addEventListener('click', () => {
+                    const index = question.dataset.index;
+                    const answer = document.querySelector(`.faq-answer[data-index="${index}"]`);
+                    
+                    question.classList.toggle('active');
+                    answer.classList.toggle('active');
+                });
+            });
+
+            // Contact Form
+            contactForm.addEventListener('submit', handleContactForm);
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 100;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                        
+                        // Close mobile menu if open
+                        navMenu.classList.remove('active');
+                        mobileToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                    }
+                });
+            });
+        }
+
+        function toggleMobileMenu() {
+            navMenu.classList.toggle('active');
+            mobileToggle.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        }
+
+        // Render Menu
+        function renderMenu(category) {
+            menuGrid.innerHTML = '';
+            
+            const filteredItems = category === 'all' 
+                ? menuItems 
+                : menuItems.filter(item => item.category === category);
+            
+            filteredItems.forEach(item => {
+                const menuCard = document.createElement('div');
+                menuCard.className = 'menu-card animate-in';
+                menuCard.innerHTML = `
+                    <img src="${item.image}" alt="${item.name}" class="menu-image" loading="lazy">
+                    <div class="menu-content">
+                        <div class="menu-header">
+                            <h3 class="menu-title">${item.name}</h3>
+                            <span class="menu-price">${item.price}</span>
+                        </div>
+                        <p class="menu-description">${item.description}</p>
+                        <button class="menu-order-btn" onclick="orderItem('${item.name}', '${item.price}')" aria-label="Order ${item.name}">
+                            <i class="fab fa-whatsapp"></i> Order via WhatsApp
+                        </button>
+                    </div>
+                `;
+                menuGrid.appendChild(menuCard);
+            });
+        }
+
+        // Order Item
+        function orderItem(itemName, itemPrice) {
+            const message = `Hello Al Jazeera Cafe! I would like to order: ${itemName} (${itemPrice}). Please confirm availability and preparation time.`;
+            window.open(`https://wa.me/254700488888?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Render Hotel Rooms
+        function renderHotelRooms() {
+            hotelRooms.forEach(room => {
+                const roomCard = document.createElement('div');
+                roomCard.className = 'room-card animate-in';
+                roomCard.innerHTML = `
+                    <img src="${room.image}" alt="${room.name}" class="room-image" loading="lazy">
+                    <div class="room-content">
+                        <div class="room-header">
+                            <h3 class="room-title">${room.name}</h3>
+                            <span class="room-price">${room.price}/night</span>
+                        </div>
+                        <p class="room-description">${room.description}</p>
+                        <div class="room-features">
+                            ${room.features.map(feature => `
+                                <div class="room-feature">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>${feature}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                        <button class="room-book-btn" onclick="bookRoom('${room.name}')" aria-label="Book ${room.name}">
+                            <i class="fas fa-bed"></i> Book Now
+                        </button>
+                    </div>
+                `;
+                hotelGrid.appendChild(roomCard);
+            });
+        }
+
+        // Book Room
+        function bookRoom(roomName) {
+            const message = `Hello Al Jazeera Hotel! I would like to book a ${roomName}. Please confirm availability and check-in details.`;
+            window.open(`https://wa.me/254700488888?text=${encodeURIComponent(message)}`, '_blank');
+        }
+
+        // Render Testimonials
+        function renderTestimonials() {
+            testimonials.forEach(testimonial => {
+                const testimonialCard = document.createElement('div');
+                testimonialCard.className = 'testimonial-card animate-in';
+                testimonialCard.innerHTML = `
+                    <div class="testimonial-quote">
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    <p class="testimonial-text">"${testimonial.text}"</p>
+                    <div class="testimonial-author">
+                        <img src="${testimonial.avatar}" alt="${testimonial.name}" class="author-avatar" loading="lazy">
+                        <div class="author-info">
+                            <h4 class="author-name">${testimonial.name}</h4>
+                            <p class="author-role">${testimonial.role}</p>
+                        </div>
+                    </div>
+                `;
+                testimonialsGrid.appendChild(testimonialCard);
+            });
+        }
+
+        // Render FAQ
+        function renderFAQ() {
+            faqs.forEach((faq, index) => {
+                const faqItem = document.createElement('div');
+                faqItem.className = 'faq-item';
+                faqItem.innerHTML = `
+                    <button class="faq-question" data-index="${index}">
+                        ${faq.question}
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-answer" data-index="${index}">
+                        <div class="faq-answer-content">
+                            ${faq.answer}
+                        </div>
+                    </div>
+                `;
+                faqContainer.appendChild(faqItem);
+            });
+        }
+
+        // Contact Form Handler
+        function handleContactForm(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const message = document.getElementById('message').value;
+            
+            alert(`Thank you, ${name}! Your message has been received. We'll contact you at ${phone} shortly.`);
+            
+            // Reset form
+            contactForm.reset();
+        }
+
+        // Animate Stats
+        function animateStats() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            const animateValue = (element, start, end, duration) => {
+                let startTimestamp = null;
+                const step = (timestamp) => {
+                    if (!startTimestamp) startTimestamp = timestamp;
+                    const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+                    element.textContent = Math.floor(progress * (end - start) + start);
+                    if (progress < 1) {
+                        window.requestAnimationFrame(step);
+                    }
+                };
+                window.requestAnimationFrame(step);
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = parseInt(entry.target.dataset.target);
+                        if (target) {
+                            animateValue(entry.target, 0, target, 2000);
+                        }
+                        observer.unobserve(entry.target);
+                    }
+                });
+            });
+            
+            statNumbers.forEach(stat => {
+                observer.observe(stat);
+            });
+        }
+
+        // Observe Animations
+        function observeAnimations() {
+            const animatedElements = document.querySelectorAll('.animate-in');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationPlayState = 'running';
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            animatedElements.forEach(element => {
+                element.style.animationPlayState = 'paused';
+                observer.observe(element);
+            });
+        }
+
+        // QR Code Generator
+        function generateQR() {
+            const qrContent = 'https://al-jazeera-cafe.github.io/al-jazeera-cafe#menu';
+            alert(`QR Code generated!\nContent: ${qrContent}\n\nTo implement: Use any QR API like https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=${encodeURIComponent(qrContent)}`);
+        }
+
+        // Scroll handler
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 500) {
+                scrollTop.style.display = 'flex';
+            } else {
+                scrollTop.style.display = 'none';
+            }
+            
+            // Update active nav link
+            const sections = document.querySelectorAll('section[id]');
+            const scrollPosition = window.scrollY + 150;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                const sectionId = section.getAttribute('id');
+                
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(10, 10, 10, 0.98)';
+                header.style.backdropFilter = 'blur(15px)';
+            } else {
+                header.style.background = 'rgba(10, 10, 10, 0.95)';
+                header.style.backdropFilter = 'blur(12px)';
+            }
+        });
+    </script>
+</body>
+</html>
